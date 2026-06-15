@@ -1,0 +1,23 @@
+let a : i32 = 12;   // 1100
+let b : i32 = 10;   // 1010
+
+let lazy : bool = false && (b > 5);
+
+let and_res : i32 = a & b;
+let xor_res : i32 = a ^ b;
+
+let shift_res : i32 = a << 1;
+
+let cmp1 : bool = (a > b) && (b != 0);
+let cmp2 : bool = !(a == b) || (b > 5);
+
+
+print(shift_res);
+print(xor_res);
+
+if (cmp1) {
+    print(1);
+}
+if (cmp2) {
+    print(0);
+}

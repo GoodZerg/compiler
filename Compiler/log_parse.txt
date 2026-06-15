@@ -1,0 +1,30 @@
+Program
+  FnDef: factorial
+    params:
+      VarDecl: n : i32
+    return_type: i32
+    body:
+      Block
+        If:
+          cond:
+            BinaryOp: '='
+              Id: n
+              Int: 0
+          then:
+            Block
+              Return:
+                Int: 1
+          else:
+            Block
+              Return:
+                BinaryOp: '*'
+                  Id: n
+                  Call: factorial
+                    BinaryOp: '-'
+                      Id: n
+                      Int: 1
+  VarDecl: res : i32 =
+    Call: factorial
+      Int: 5
+  Print:
+    Id: res

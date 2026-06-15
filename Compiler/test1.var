@@ -1,0 +1,22 @@
+if(false){
+	let testf : i32 = 321;
+}else{
+	let test : i32 = 123;
+}
+let x : i32 = 10 + 5;
+let y : i32 = 20;
+if (x < y) {
+    print(x + y);
+    while (x < 15) {
+        x = x + 1;
+        if (x == 13) {
+            continue;
+        }
+        print(x);
+        if (x == 14) {
+            break;
+        }
+    }
+} else {
+    print(x - y);
+}
