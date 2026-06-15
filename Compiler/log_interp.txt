@@ -1,0 +1,237 @@
+Tick 1: FnDef factorial
+  Stack: [global ()] 
+-------------------------------
+Tick 2: VarDecl res
+  Stack: [global ()] 
+-------------------------------
+Tick 3: Eval Call factorial
+  Stack: [global ()] 
+-------------------------------
+Tick 4: Eval Int 5
+  Stack: [global ()] 
+-------------------------------
+Tick 5: Block
+  Stack: [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 6: If
+  Stack: [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 7: Eval Binary ==
+  Stack: [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 8: Eval ID n
+  Stack: [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 9: Eval Int 0
+  Stack: [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 10: Block
+  Stack: [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 11: Return
+  Stack: [factorial ()] [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 12: Eval Binary *
+  Stack: [factorial ()] [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 13: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 14: Eval Call factorial
+  Stack: [factorial ()] [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 15: Eval Binary -
+  Stack: [factorial ()] [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 16: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 17: Eval Int 1
+  Stack: [factorial ()] [factorial ()] [factorial (n=5)] [global ()] 
+-------------------------------
+Tick 18: Block
+  Stack: [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 19: If
+  Stack: [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 20: Eval Binary ==
+  Stack: [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 21: Eval ID n
+  Stack: [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 22: Eval Int 0
+  Stack: [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 23: Block
+  Stack: [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 24: Return
+  Stack: [factorial ()] [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 25: Eval Binary *
+  Stack: [factorial ()] [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 26: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 27: Eval Call factorial
+  Stack: [factorial ()] [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 28: Eval Binary -
+  Stack: [factorial ()] [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 29: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 30: Eval Int 1
+  Stack: [factorial ()] [factorial ()] [factorial (n=4)] [global ()] 
+-------------------------------
+Tick 31: Block
+  Stack: [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 32: If
+  Stack: [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 33: Eval Binary ==
+  Stack: [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 34: Eval ID n
+  Stack: [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 35: Eval Int 0
+  Stack: [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 36: Block
+  Stack: [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 37: Return
+  Stack: [factorial ()] [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 38: Eval Binary *
+  Stack: [factorial ()] [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 39: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 40: Eval Call factorial
+  Stack: [factorial ()] [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 41: Eval Binary -
+  Stack: [factorial ()] [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 42: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 43: Eval Int 1
+  Stack: [factorial ()] [factorial ()] [factorial (n=3)] [global ()] 
+-------------------------------
+Tick 44: Block
+  Stack: [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 45: If
+  Stack: [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 46: Eval Binary ==
+  Stack: [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 47: Eval ID n
+  Stack: [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 48: Eval Int 0
+  Stack: [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 49: Block
+  Stack: [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 50: Return
+  Stack: [factorial ()] [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 51: Eval Binary *
+  Stack: [factorial ()] [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 52: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 53: Eval Call factorial
+  Stack: [factorial ()] [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 54: Eval Binary -
+  Stack: [factorial ()] [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 55: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 56: Eval Int 1
+  Stack: [factorial ()] [factorial ()] [factorial (n=2)] [global ()] 
+-------------------------------
+Tick 57: Block
+  Stack: [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 58: If
+  Stack: [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 59: Eval Binary ==
+  Stack: [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 60: Eval ID n
+  Stack: [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 61: Eval Int 0
+  Stack: [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 62: Block
+  Stack: [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 63: Return
+  Stack: [factorial ()] [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 64: Eval Binary *
+  Stack: [factorial ()] [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 65: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 66: Eval Call factorial
+  Stack: [factorial ()] [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 67: Eval Binary -
+  Stack: [factorial ()] [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 68: Eval ID n
+  Stack: [factorial ()] [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 69: Eval Int 1
+  Stack: [factorial ()] [factorial ()] [factorial (n=1)] [global ()] 
+-------------------------------
+Tick 70: Block
+  Stack: [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 71: If
+  Stack: [factorial ()] [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 72: Eval Binary ==
+  Stack: [factorial ()] [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 73: Eval ID n
+  Stack: [factorial ()] [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 74: Eval Int 0
+  Stack: [factorial ()] [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 75: Block
+  Stack: [factorial ()] [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 76: Return
+  Stack: [factorial ()] [factorial ()] [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 77: Eval Int 1
+  Stack: [factorial ()] [factorial ()] [factorial (n=0)] [global ()] 
+-------------------------------
+Tick 78: Print
+  Stack: [global (res=120)] 
+-------------------------------
+Tick 79: Eval ID res
+  Stack: [global (res=120)] 
+-------------------------------

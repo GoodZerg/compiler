@@ -1,0 +1,15 @@
+let a : i32;
+let b : str;
+{
+    let c : bool = true;
+    a = 5;
+    {
+        let d : i16 = 1;
+        a = a + d * 2 + (a - d);
+    }
+}
+print(a);
+
+if(false){
+	let asd: i32 = 0;
+}
